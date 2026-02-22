@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# .env files
+.env
+.env.*
+!.env.example    # keep .env.example if you use it
+
+# Local machine config (optional, adjust as needed)
+.idea          # JetBrains IDEs
+.vscode        # VS Code
+*.local        # local config files
+npm-debug.log* # debug logs
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pnpm-error.log*
+.pnpm-store
+
+# OS-specific files
+.DS_Store      # macOS
+Thumbs.db      # Windows
